@@ -7,8 +7,8 @@
 
 ## 🖼️ Screenshots
 
-> **Add screenshots here after running the app.**
-> Suggested shots: sidebar navigation · blog form · generated content workspace · social media output · mobile layout
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f902f8ea-7d04-4408-8e20-2aad69ade6ce" />
+
 
 ---
 
