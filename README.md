@@ -8,7 +8,8 @@
 ## 🖼️ Screenshots
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f902f8ea-7d04-4408-8e20-2aad69ade6ce" />
-
+<img width="1920" height="1029" alt="image" src="https://github.com/user-attachments/assets/51b4cafe-c9d4-4a7a-9182-f6f6bbea2029" />
+file:///C:/Users/DELL/Downloads/mock_generation_test_1783838969634.webp
 
 ---
 
